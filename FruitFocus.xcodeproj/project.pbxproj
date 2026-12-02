@@ -1,0 +1,890 @@
+// !$*UTF8*$!
+{
+	"classes" = {
+	};
+	"objectVersion" = "56";
+	"archiveVersion" = "1";
+	"objects" = {
+		"663218A6DC48463A82E7DC11" = {
+			"isa" = "PBXGroup";
+			"name" = "Products";
+			"children" = (
+				"CFADEA3F60104F6A84CCAB66",
+				"2552B70974B4435E80AA3452",
+				"6ADB0A7F077D454BAF3C8968",
+				"5243436BEF60487F8E889D0D",
+			);
+			"sourceTree" = "<group>";
+		};
+		"BC11CBE8F0D3460399FB0D45" = {
+			"isa" = "PBXContainerItemProxy";
+			"containerPortal" = "33BCB3E5B428452D92BD9CFE";
+			"remoteGlobalIDString" = "5949A19DABF44CAAB1C49CD3";
+			"remoteInfo" = "Glint";
+			"proxyType" = "1";
+		};
+		"2552B70974B4435E80AA3452" = {
+			"path" = "Glint.appex";
+			"isa" = "PBXFileReference";
+			"includeInIndex" = "0";
+			"explicitFileType" = "wrapper.app-extension";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"61FBC57647DA4CF390FED1E1" = {
+			"isa" = "PBXFileReference";
+			"path" = "Sources/GardenScene.swift";
+			"lastKnownFileType" = "sourcecode.swift";
+			"sourceTree" = "<group>";
+		};
+		"61FBC57647DA4CF390FED1E2" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "61FBC57647DA4CF390FED1E1";
+		};
+		"61FBC57647DA4CF390FED1E3" = {
+			"isa" = "PBXFileReference";
+			"path" = "Sources/GardenWelcome.swift";
+			"lastKnownFileType" = "sourcecode.swift";
+			"sourceTree" = "<group>";
+		};
+		"61FBC57647DA4CF390FED1E4" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "61FBC57647DA4CF390FED1E3";
+		};
+		"61FBC57647DA4CF390FED1D1" = {
+			"isa" = "PBXFileReference";
+			"path" = "Sources/FocusCatalog.swift";
+			"lastKnownFileType" = "sourcecode.swift";
+			"sourceTree" = "<group>";
+		};
+		"61FBC57647DA4CF390FED1D2" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "61FBC57647DA4CF390FED1D1";
+		};
+		"074A8ECE281242C0A034CCF0" = {
+			"path" = "Sources/Zest19.swift";
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"sourceTree" = "<group>";
+		};
+		"DCA4F3BC89C44329AD9D823C" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Debug";
+			"buildSettings" = {
+				"CODE_SIGN_ENTITLEMENTS" = "Configuration/Glint.entitlements";
+				"MARKETING_VERSION" = "1.2.3";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.fruitfocus.app.glint";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CURRENT_PROJECT_VERSION" = "284";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD" = "NO";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+				"GCC_OPTIMIZATION_LEVEL" = "0";
+				"SUPPORTS_MACCATALYST" = "NO";
+				"TARGETED_DEVICE_FAMILY" = "1,2";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SDKROOT" = "iphoneos";
+				"LD_RUNPATH_SEARCH_PATHS" = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				"SWIFT_VERSION" = "5.0";
+				"PRODUCT_NAME" = "Glint";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "17.4";
+				"APPLICATION_EXTENSION_API_ONLY" = "YES";
+				"SKIP_INSTALL" = "YES";
+				"SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD" = "NO";
+				"SWIFT_EMIT_LOC_STRINGS" = "NO";
+				"INFOPLIST_FILE" = "Configuration/GlintInfo.plist";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+			};
+		};
+		"FB1B30A2D64242DDA35AC870" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"B3E7D9674AC84D2BB94C521D",
+				"D132B70041C5444581C17566",
+				"115DC77C53E24C96BED292F0",
+				"61FBC57647DA4CF390FED1D2",
+				"61FBC57647DA4CF390FED1E4",
+				"61FBC57647DA4CF390FED1E2",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"22B420748A1041AA9584AC04" = {
+			"isa" = "PBXGroup";
+			"sourceTree" = "<group>";
+			"children" = (
+				"910EFAB808CE4B69896EB612",
+				"A250C13AE70444D4B030CD40",
+				"074A8ECE281242C0A034CCF0",
+				"61FBC57647DA4CF390FED1D1",
+				"61FBC57647DA4CF390FED1E3",
+				"61FBC57647DA4CF390FED1E1",
+				"5653521D078049E2B59B0EB2",
+				"3C54FFA085EA45B7BCDF8814",
+				"FC0554DF71F9444CB7D4D7E1",
+				"80F56E723FE5435F899CBD25",
+				"6754ECF5616140EE91674295",
+				"9905E7A2F1F44E6B8BE79309",
+				"61FBC57647DA4CF390FED1E5",
+				"2EF1107B1763446D82244362",
+				"CC4A672F26D4496A97CBB855",
+				"546FE1D75E1A4C6E8481DE19",
+				"8FEFE574A4E7481F8B7FC5A9",
+				"9DB76FB65FF045E680C2A9AA",
+				"663218A6DC48463A82E7DC11",
+			);
+		};
+		"CC4A672F26D4496A97CBB855" = {
+			"path" = "Configuration/OrbeInfo.plist";
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.xml";
+			"sourceTree" = "<group>";
+		};
+		"5653521D078049E2B59B0EB2" = {
+			"path" = "Sources/Glint55.swift";
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"sourceTree" = "<group>";
+		};
+		"B58F1E792129417A865671B5" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"8C79E622F26F4E6EB5297A04",
+				"902C5BB258A54DD1848A16BC",
+				"61FBC57647DA4CF390FED1E6",
+				"0BBC40920E744B7A84827E09",
+				"BC0C292BFBDF4814AC559AE2",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"6F862E7B6F88464BA901593F" = {
+			"isa" = "XCConfigurationList";
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+			"buildConfigurations" = (
+				"AAE5D48F157B4887BCEFC286",
+				"65C9806002B8438995E4D564",
+			);
+		};
+		"0D69AA1AE9894A4FA23B70CE" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Release";
+			"buildSettings" = {
+				"SWIFT_COMPILATION_MODE" = "wholemodule";
+				"MARKETING_VERSION" = "1.2.3";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.fruitfocus.app.flow";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CURRENT_PROJECT_VERSION" = "284";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD" = "NO";
+				"TEST_TARGET_NAME" = "Orbe";
+				"SUPPORTS_MACCATALYST" = "NO";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"TARGETED_DEVICE_FAMILY" = "1,2";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"SDKROOT" = "iphoneos";
+				"COPY_PHASE_STRIP" = "YES";
+				"SWIFT_VERSION" = "5.0";
+				"PRODUCT_NAME" = "HarvestFlow";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "17.4";
+				"SKIP_INSTALL" = "YES";
+				"SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD" = "NO";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"ENABLE_TESTABILITY" = "NO";
+				"DEPLOYMENT_POSTPROCESSING" = "YES";
+				"STRIP_INSTALLED_PRODUCT" = "YES";
+				"STRIP_STYLE" = "non-global";
+				"SWIFT_SERIALIZE_DEBUGGING_OPTIONS" = "NO";
+			};
+		};
+		"CE4CB48107BD4B53B91DE87C" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"689BD62896DF4809B28B8A4C",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"9DB76FB65FF045E680C2A9AA" = {
+			"path" = "Configuration/Glint.entitlements";
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.xml";
+			"sourceTree" = "<group>";
+		};
+		"65C9806002B8438995E4D564" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Release";
+			"buildSettings" = {
+				"BUNDLE_LOADER" = "$(TEST_HOST)";
+				"MARKETING_VERSION" = "1.2.3";
+				"SWIFT_COMPILATION_MODE" = "wholemodule";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.fruitfocus.app.spec";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CURRENT_PROJECT_VERSION" = "284";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD" = "NO";
+				"TEST_HOST" = "$(BUILT_PRODUCTS_DIR)/Orbe.app/Orbe";
+				"SUPPORTS_MACCATALYST" = "NO";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"TARGETED_DEVICE_FAMILY" = "1,2";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"SDKROOT" = "iphoneos";
+				"COPY_PHASE_STRIP" = "YES";
+				"SWIFT_VERSION" = "5.0";
+				"PRODUCT_NAME" = "PipSpec";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "17.4";
+				"SKIP_INSTALL" = "YES";
+				"SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD" = "NO";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"ENABLE_TESTABILITY" = "NO";
+				"DEPLOYMENT_POSTPROCESSING" = "YES";
+				"STRIP_INSTALLED_PRODUCT" = "YES";
+				"STRIP_STYLE" = "non-global";
+				"SWIFT_SERIALIZE_DEBUGGING_OPTIONS" = "NO";
+			};
+		};
+		"910EFAB808CE4B69896EB612" = {
+			"path" = "Sources/Pip42.swift";
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"sourceTree" = "<group>";
+		};
+		"9029F1B376674A6E93CC20E0" = {
+			"buildConfigurationList" = "B64B0A3D7D8744D98C8B6811";
+			"productReference" = "CFADEA3F60104F6A84CCAB66";
+			"productType" = "com.apple.product-type.application";
+			"productName" = "Orbe";
+			"isa" = "PBXNativeTarget";
+			"buildPhases" = (
+				"FB1B30A2D64242DDA35AC870",
+				"0653FF0AFAA6465B90F825A7",
+				"B58F1E792129417A865671B5",
+				"718D0C228143489BA9445A2E",
+			);
+			"dependencies" = (
+				"6C116383161E4936A7D0BF9A",
+			);
+			"name" = "Orbe";
+			"buildRules" = (
+			);
+		};
+		"C77C594DD7454BDCA2B2DCA8" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "2EF1107B1763446D82244362";
+		};
+		"D26F2F1DA23C43AF9ED22FD3" = {
+			"isa" = "PBXTargetDependency";
+			"target" = "9029F1B376674A6E93CC20E0";
+			"targetProxy" = "D1AFB761A64A4A65823F5559";
+		};
+		"6754ECF5616140EE91674295" = {
+			"path" = "Resources/Localizable.xcstrings";
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.json.xcstrings";
+			"sourceTree" = "<group>";
+		};
+		"215F9E85DB10447C9B5ACE01" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"016CDEE667C742E7A1FE9FAC" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "910EFAB808CE4B69896EB612";
+		};
+		"1768983E08234A649222D6A8" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "6754ECF5616140EE91674295";
+		};
+		"AF7095CF3F8C45CC997A4C84" = {
+			"isa" = "PBXTargetDependency";
+			"target" = "9029F1B376674A6E93CC20E0";
+			"targetProxy" = "AE0CEBDC815F49EE9193CA57";
+		};
+		"115DC77C53E24C96BED292F0" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "074A8ECE281242C0A034CCF0";
+		};
+		"3C54FFA085EA45B7BCDF8814" = {
+			"path" = "Tests/PipSpec.swift";
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"sourceTree" = "<group>";
+		};
+		"0653FF0AFAA6465B90F825A7" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"B97942D2C75045C0A411C8D6" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "5653521D078049E2B59B0EB2";
+		};
+		"1154949205624D31962DED3D" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Debug";
+			"buildSettings" = {
+				"SWIFT_STRICT_CONCURRENCY" = "minimal";
+				"CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER" = "YES";
+				"CLANG_WARN_DOCUMENTATION_COMMENTS" = "YES";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+				"GCC_OPTIMIZATION_LEVEL" = "0";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"ENABLE_TESTABILITY" = "YES";
+				"DEVELOPMENT_LANGUAGE" = "en";
+				"GCC_C_LANGUAGE_STANDARD" = "gnu17";
+				"CLANG_ENABLE_OBJC_ARC" = "YES";
+			};
+		};
+		"BC0C292BFBDF4814AC559AE2" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "2EF1107B1763446D82244362";
+		};
+		"689BD62896DF4809B28B8A4C" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "FC0554DF71F9444CB7D4D7E1";
+		};
+		"6C116383161E4936A7D0BF9A" = {
+			"isa" = "PBXTargetDependency";
+			"target" = "5949A19DABF44CAAB1C49CD3";
+			"targetProxy" = "BC11CBE8F0D3460399FB0D45";
+		};
+		"6D269845AE5D4F8AAB506D75" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"016CDEE667C742E7A1FE9FAC",
+				"B97942D2C75045C0A411C8D6",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"8FEFE574A4E7481F8B7FC5A9" = {
+			"path" = "Configuration/Orbe.entitlements";
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.xml";
+			"sourceTree" = "<group>";
+		};
+		"0BBC40920E744B7A84827E09" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "9905E7A2F1F44E6B8BE79309";
+		};
+		"CAE1C3ABC70E414AB2E512BC" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"61FBC57647DA4CF390FED1E5" = {
+			"isa" = "PBXFileReference";
+			"path" = "Resources/LaunchScreen.storyboard";
+			"lastKnownFileType" = "file.storyboard";
+			"sourceTree" = "<group>";
+		};
+		"61FBC57647DA4CF390FED1E6" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "61FBC57647DA4CF390FED1E5";
+		};
+		"9905E7A2F1F44E6B8BE79309" = {
+			"path" = "Resources/InfoPlist.xcstrings";
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.json.xcstrings";
+			"sourceTree" = "<group>";
+		};
+		"B3E7D9674AC84D2BB94C521D" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "910EFAB808CE4B69896EB612";
+		};
+		"4FFAAD3D0A1A4776B9CF0A94" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"CA206888F41B45BA84827473" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Release";
+			"buildSettings" = {
+				"CODE_SIGN_ENTITLEMENTS" = "Configuration/Glint.entitlements";
+				"MARKETING_VERSION" = "1.2.3";
+				"SWIFT_COMPILATION_MODE" = "wholemodule";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.fruitfocus.app.glint";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CURRENT_PROJECT_VERSION" = "284";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD" = "NO";
+				"SUPPORTS_MACCATALYST" = "NO";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"TARGETED_DEVICE_FAMILY" = "1,2";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"SDKROOT" = "iphoneos";
+				"LD_RUNPATH_SEARCH_PATHS" = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				"COPY_PHASE_STRIP" = "YES";
+				"SWIFT_VERSION" = "5.0";
+				"PRODUCT_NAME" = "Glint";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "17.4";
+				"APPLICATION_EXTENSION_API_ONLY" = "YES";
+				"SKIP_INSTALL" = "YES";
+				"SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD" = "NO";
+				"SWIFT_EMIT_LOC_STRINGS" = "NO";
+				"INFOPLIST_FILE" = "Configuration/GlintInfo.plist";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"ENABLE_TESTABILITY" = "NO";
+				"DEPLOYMENT_POSTPROCESSING" = "YES";
+				"STRIP_INSTALLED_PRODUCT" = "YES";
+				"STRIP_STYLE" = "non-global";
+				"SWIFT_SERIALIZE_DEBUGGING_OPTIONS" = "NO";
+			};
+		};
+		"B64B0A3D7D8744D98C8B6811" = {
+			"isa" = "XCConfigurationList";
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+			"buildConfigurations" = (
+				"195587AA9D804A0E900415F6",
+				"EA10E95C624C467C8A998FAC",
+			);
+		};
+		"AAE5D48F157B4887BCEFC286" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Debug";
+			"buildSettings" = {
+				"BUNDLE_LOADER" = "$(TEST_HOST)";
+				"MARKETING_VERSION" = "1.2.3";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.fruitfocus.app.spec";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CURRENT_PROJECT_VERSION" = "284";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD" = "NO";
+				"TEST_HOST" = "$(BUILT_PRODUCTS_DIR)/Orbe.app/Orbe";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+				"GCC_OPTIMIZATION_LEVEL" = "0";
+				"SUPPORTS_MACCATALYST" = "NO";
+				"TARGETED_DEVICE_FAMILY" = "1,2";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SDKROOT" = "iphoneos";
+				"SWIFT_VERSION" = "5.0";
+				"PRODUCT_NAME" = "PipSpec";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "17.4";
+				"SKIP_INSTALL" = "YES";
+				"SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD" = "NO";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+			};
+		};
+		"B60CE2DE7AB94F70838CAE80" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"6ADB0A7F077D454BAF3C8968" = {
+			"path" = "PipSpec.xctest";
+			"isa" = "PBXFileReference";
+			"includeInIndex" = "0";
+			"explicitFileType" = "wrapper.cfbundle";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"D8C27EE4F3CB4B928687E90E" = {
+			"buildConfigurationList" = "6F862E7B6F88464BA901593F";
+			"productReference" = "6ADB0A7F077D454BAF3C8968";
+			"productType" = "com.apple.product-type.bundle.unit-test";
+			"productName" = "PipSpec";
+			"isa" = "PBXNativeTarget";
+			"buildPhases" = (
+				"B2DDC56F8B1944BE8EF4DFA9",
+				"B60CE2DE7AB94F70838CAE80",
+				"4FFAAD3D0A1A4776B9CF0A94",
+			);
+			"dependencies" = (
+				"D26F2F1DA23C43AF9ED22FD3",
+			);
+			"name" = "PipSpec";
+			"buildRules" = (
+			);
+		};
+		"718D0C228143489BA9445A2E" = {
+			"buildActionMask" = "2147483647";
+			"dstSubfolderSpec" = "13";
+			"isa" = "PBXCopyFilesBuildPhase";
+			"runOnlyForDeploymentPostprocessing" = "0";
+			"dstPath" = "";
+			"files" = (
+				"39FD2C09A2A4450A8012F9FE",
+			);
+			"name" = "Embed Glint";
+		};
+		"195587AA9D804A0E900415F6" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Debug";
+			"buildSettings" = {
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				"CODE_SIGN_ENTITLEMENTS" = "Configuration/Orbe.entitlements";
+				"MARKETING_VERSION" = "1.2.3";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.fruitfocus.app";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CURRENT_PROJECT_VERSION" = "284";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD" = "NO";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+				"GCC_OPTIMIZATION_LEVEL" = "0";
+				"SUPPORTS_MACCATALYST" = "NO";
+				"TARGETED_DEVICE_FAMILY" = "1,2";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SDKROOT" = "iphoneos";
+				"LD_RUNPATH_SEARCH_PATHS" = "$(inherited) @executable_path/Frameworks";
+				"SWIFT_VERSION" = "5.0";
+				"PRODUCT_NAME" = "Orbe";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "17.4";
+				"SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD" = "NO";
+				"SWIFT_EMIT_LOC_STRINGS" = "NO";
+				"INFOPLIST_FILE" = "Configuration/OrbeInfo.plist";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+			};
+		};
+		"902C5BB258A54DD1848A16BC" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "6754ECF5616140EE91674295";
+		};
+		"1BB7813212C84F97BA4AAEC0" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"39FD2C09A2A4450A8012F9FE" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "2552B70974B4435E80AA3452";
+			"settings" = {
+				"ATTRIBUTES" = (
+					"RemoveHeadersOnCopy",
+				);
+			};
+		};
+		"FC0554DF71F9444CB7D4D7E1" = {
+			"path" = "Tests/HarvestFlow.swift";
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"sourceTree" = "<group>";
+		};
+		"D1AFB761A64A4A65823F5559" = {
+			"isa" = "PBXContainerItemProxy";
+			"containerPortal" = "33BCB3E5B428452D92BD9CFE";
+			"remoteGlobalIDString" = "9029F1B376674A6E93CC20E0";
+			"remoteInfo" = "Orbe";
+			"proxyType" = "1";
+		};
+		"7F23BC6D4FEB42BCB653739D" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "3C54FFA085EA45B7BCDF8814";
+		};
+		"5243436BEF60487F8E889D0D" = {
+			"path" = "HarvestFlow.xctest";
+			"isa" = "PBXFileReference";
+			"includeInIndex" = "0";
+			"explicitFileType" = "wrapper.cfbundle";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"9EB6440C12694D19A4FB64F7" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "9905E7A2F1F44E6B8BE79309";
+		};
+		"D132B70041C5444581C17566" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "A250C13AE70444D4B030CD40";
+		};
+		"2EF1107B1763446D82244362" = {
+			"path" = "Resources/PrivacyInfo.xcprivacy";
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.xml";
+			"sourceTree" = "<group>";
+		};
+		"CFADEA3F60104F6A84CCAB66" = {
+			"path" = "Orbe.app";
+			"isa" = "PBXFileReference";
+			"includeInIndex" = "0";
+			"explicitFileType" = "wrapper.application";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"26CCA72CEB57475BA586D710" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Release";
+			"buildSettings" = {
+				"SWIFT_STRICT_CONCURRENCY" = "minimal";
+				"CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER" = "YES";
+				"CLANG_WARN_DOCUMENTATION_COMMENTS" = "YES";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"SWIFT_COMPILATION_MODE" = "wholemodule";
+				"COPY_PHASE_STRIP" = "YES";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"ENABLE_TESTABILITY" = "NO";
+				"DEVELOPMENT_LANGUAGE" = "en";
+				"GCC_C_LANGUAGE_STANDARD" = "gnu17";
+				"CLANG_ENABLE_OBJC_ARC" = "YES";
+				"DEPLOYMENT_POSTPROCESSING" = "YES";
+				"STRIP_INSTALLED_PRODUCT" = "YES";
+				"STRIP_STYLE" = "non-global";
+				"SWIFT_SERIALIZE_DEBUGGING_OPTIONS" = "NO";
+			};
+		};
+		"80F56E723FE5435F899CBD25" = {
+			"path" = "Resources/Harvest.xcassets";
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "folder.assetcatalog";
+			"sourceTree" = "<group>";
+		};
+		"C4594B0C1DFD4331B55EF251" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"1768983E08234A649222D6A8",
+				"9EB6440C12694D19A4FB64F7",
+				"C77C594DD7454BDCA2B2DCA8",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"0BF74520CA704DF1A947529B" = {
+			"isa" = "XCConfigurationList";
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+			"buildConfigurations" = (
+				"0538B79AA8084110893F9088",
+				"0D69AA1AE9894A4FA23B70CE",
+			);
+		};
+		"EA10E95C624C467C8A998FAC" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Release";
+			"buildSettings" = {
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				"CODE_SIGN_ENTITLEMENTS" = "Configuration/Orbe.entitlements";
+				"MARKETING_VERSION" = "1.2.3";
+				"SWIFT_COMPILATION_MODE" = "wholemodule";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.fruitfocus.app";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CURRENT_PROJECT_VERSION" = "284";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD" = "NO";
+				"SUPPORTS_MACCATALYST" = "NO";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"TARGETED_DEVICE_FAMILY" = "1,2";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"SDKROOT" = "iphoneos";
+				"LD_RUNPATH_SEARCH_PATHS" = "$(inherited) @executable_path/Frameworks";
+				"COPY_PHASE_STRIP" = "YES";
+				"SWIFT_VERSION" = "5.0";
+				"PRODUCT_NAME" = "Orbe";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "17.4";
+				"SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD" = "NO";
+				"SWIFT_EMIT_LOC_STRINGS" = "NO";
+				"INFOPLIST_FILE" = "Configuration/OrbeInfo.plist";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"ENABLE_TESTABILITY" = "NO";
+				"DEPLOYMENT_POSTPROCESSING" = "YES";
+				"STRIP_INSTALLED_PRODUCT" = "YES";
+				"STRIP_STYLE" = "non-global";
+				"SWIFT_SERIALIZE_DEBUGGING_OPTIONS" = "NO";
+			};
+		};
+		"5949A19DABF44CAAB1C49CD3" = {
+			"buildConfigurationList" = "FDEB496A61FE447F91D2B414";
+			"productReference" = "2552B70974B4435E80AA3452";
+			"productType" = "com.apple.product-type.app-extension";
+			"productName" = "Glint";
+			"isa" = "PBXNativeTarget";
+			"buildPhases" = (
+				"6D269845AE5D4F8AAB506D75",
+				"215F9E85DB10447C9B5ACE01",
+				"C4594B0C1DFD4331B55EF251",
+			);
+			"dependencies" = (
+			);
+			"name" = "Glint";
+			"buildRules" = (
+			);
+		};
+		"B2DDC56F8B1944BE8EF4DFA9" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"7F23BC6D4FEB42BCB653739D",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"0538B79AA8084110893F9088" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Debug";
+			"buildSettings" = {
+				"MARKETING_VERSION" = "1.2.3";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.fruitfocus.app.flow";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CURRENT_PROJECT_VERSION" = "284";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD" = "NO";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+				"TEST_TARGET_NAME" = "Orbe";
+				"SUPPORTS_MACCATALYST" = "NO";
+				"GCC_OPTIMIZATION_LEVEL" = "0";
+				"TARGETED_DEVICE_FAMILY" = "1,2";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SDKROOT" = "iphoneos";
+				"SWIFT_VERSION" = "5.0";
+				"PRODUCT_NAME" = "HarvestFlow";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "17.4";
+				"SKIP_INSTALL" = "YES";
+				"SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD" = "NO";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+			};
+		};
+		"1896A5D439FE41318A790E7F" = {
+			"buildConfigurationList" = "0BF74520CA704DF1A947529B";
+			"productReference" = "5243436BEF60487F8E889D0D";
+			"productType" = "com.apple.product-type.bundle.ui-testing";
+			"productName" = "HarvestFlow";
+			"isa" = "PBXNativeTarget";
+			"buildPhases" = (
+				"CE4CB48107BD4B53B91DE87C",
+				"CAE1C3ABC70E414AB2E512BC",
+				"1BB7813212C84F97BA4AAEC0",
+			);
+			"dependencies" = (
+				"AF7095CF3F8C45CC997A4C84",
+			);
+			"name" = "HarvestFlow";
+			"buildRules" = (
+			);
+		};
+		"FDEB496A61FE447F91D2B414" = {
+			"isa" = "XCConfigurationList";
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+			"buildConfigurations" = (
+				"DCA4F3BC89C44329AD9D823C",
+				"CA206888F41B45BA84827473",
+			);
+		};
+		"A250C13AE70444D4B030CD40" = {
+			"path" = "Sources/Rind8.swift";
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"sourceTree" = "<group>";
+		};
+		"546FE1D75E1A4C6E8481DE19" = {
+			"path" = "Configuration/GlintInfo.plist";
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.xml";
+			"sourceTree" = "<group>";
+		};
+		"8C79E622F26F4E6EB5297A04" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "80F56E723FE5435F899CBD25";
+		};
+		"33BCB3E5B428452D92BD9CFE" = {
+			"buildConfigurationList" = "AD6DEC6316C74C7BBA54A6C3";
+			"targets" = (
+				"9029F1B376674A6E93CC20E0",
+				"5949A19DABF44CAAB1C49CD3",
+				"D8C27EE4F3CB4B928687E90E",
+				"1896A5D439FE41318A790E7F",
+			);
+			"developmentRegion" = "en-US";
+			"knownRegions" = (
+				"Base",
+				"en-US",
+				"en-GB",
+				"en-CA",
+				"fr-CA",
+				"en-AU",
+				"de-DE",
+				"fr-FR",
+				"it-IT",
+				"nl-NL",
+				"ja-JP",
+				"ko-KR",
+				"sv-SE",
+				"da-DK",
+				"nb-NO",
+				"fi-FI",
+				"pt-BR",
+				"en",
+				"de",
+				"fr",
+			);
+			"isa" = "PBXProject";
+			"compatibilityVersion" = "Xcode 14.0";
+			"productRefGroup" = "663218A6DC48463A82E7DC11";
+			"projectDirPath" = "";
+			"attributes" = {
+				"BuildIndependentTargetsInParallel" = "YES";
+				"LastUpgradeCheck" = "2720";
+				"ORGANIZATIONNAME" = "Orchard Pulse Atelier";
+				"TargetAttributes" = {
+					"9029F1B376674A6E93CC20E0" = {
+						"SystemCapabilities" = {
+							"com.apple.Push" = {
+								"enabled" = "1";
+							};
+							"com.apple.ApplicationGroups.iOS" = {
+								"enabled" = "1";
+							};
+							
+						};
+						"CreatedOnToolsVersion" = "27.2";
+					};
+					"5949A19DABF44CAAB1C49CD3" = {
+						"SystemCapabilities" = {
+							"com.apple.ApplicationGroups.iOS" = {
+								"enabled" = "1";
+							};
+						};
+						"CreatedOnToolsVersion" = "27.2";
+					};
+				};
+			};
+			"hasScannedForEncodings" = "0";
+			"projectRoot" = "";
+			"mainGroup" = "22B420748A1041AA9584AC04";
+		};
+		"AD6DEC6316C74C7BBA54A6C3" = {
+			"isa" = "XCConfigurationList";
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+			"buildConfigurations" = (
+				"1154949205624D31962DED3D",
+				"26CCA72CEB57475BA586D710",
+			);
+		};
+		"AE0CEBDC815F49EE9193CA57" = {
+			"isa" = "PBXContainerItemProxy";
+			"containerPortal" = "33BCB3E5B428452D92BD9CFE";
+			"remoteGlobalIDString" = "9029F1B376674A6E93CC20E0";
+			"remoteInfo" = "Orbe";
+			"proxyType" = "1";
+		};
+	};
+	"rootObject" = "33BCB3E5B428452D92BD9CFE";
+}

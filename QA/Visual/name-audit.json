@@ -1,0 +1,67 @@
+{
+  "canonicalName": "SweetFocus",
+  "utf8Hex": "5377656574466f637573",
+  "bundleNames": {
+    "Orbe.app": {
+      "base": {
+        "CFBundleDisplayName": "SweetFocus",
+        "CFBundleName": "SweetFocus"
+      },
+      "en": {
+        "CFBundleDisplayName": "SweetFocus",
+        "CFBundleName": "SweetFocus"
+      },
+      "de": {
+        "CFBundleDisplayName": "SweetFocus",
+        "CFBundleName": "SweetFocus"
+      },
+      "fr": {
+        "CFBundleDisplayName": "SweetFocus",
+        "CFBundleName": "SweetFocus"
+      },
+      "pt-BR": {
+        "CFBundleDisplayName": "SweetFocus",
+        "CFBundleName": "SweetFocus"
+      }
+    },
+    "Glint.appex": {
+      "base": {
+        "CFBundleDisplayName": "SweetFocus",
+        "CFBundleName": "SweetFocus"
+      },
+      "en": {
+        "CFBundleDisplayName": "SweetFocus",
+        "CFBundleName": "SweetFocus"
+      },
+      "de": {
+        "CFBundleDisplayName": "SweetFocus",
+        "CFBundleName": "SweetFocus"
+      },
+      "fr": {
+        "CFBundleDisplayName": "SweetFocus",
+        "CFBundleName": "SweetFocus"
+      },
+      "pt-BR": {
+        "CFBundleDisplayName": "SweetFocus",
+        "CFBundleName": "SweetFocus"
+      }
+    }
+  },
+  "exportTitles": {
+    "en": "SweetFocus – Focus history",
+    "de": "SweetFocus – Fokusverlauf",
+    "fr": "SweetFocus – Historique de concentration",
+    "pt-BR": "SweetFocus – Histórico de foco"
+  },
+  "notificationsDisplayName": "SweetFocus",
+  "launchStoryboard": "LaunchScreen",
+  "watchCompanionPresent": false,
+  "visibleEvidence": {
+    "launch": "iPad/brand-launch.png",
+    "garden": "iPhone/garden-01-entry.png",
+    "settings": "iPhone/brand-settings.png",
+    "homeAndNotification": "iPhone/brand-notification.png",
+    "carousel": "iPad/welcome-01-bud.png",
+    "notificationStyle": "The compact iPhone banner shows the app icon. SweetFocus is readable under the app icon on the Home Screen in the same capture."
+  }
+}

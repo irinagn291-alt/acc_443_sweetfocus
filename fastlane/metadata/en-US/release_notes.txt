@@ -1,0 +1,1 @@
+Version 1.2.3 includes the focus timer, illustrated garden journal, weekly programs, and JSON history import and export.

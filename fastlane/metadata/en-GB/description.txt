@@ -1,0 +1,7 @@
+Set a focus interval and watch a bud grow on an illustrated garden branch. Each completed focus interval earns one fruit. Tap a fruit to see when you focused, how long you spent and which task you worked on, if you chose one.
+
+Start with 25 minutes of focus and a 5-minute break, set your own durations or choose from 36 focus rituals with preset timings and a short cue. Start, pause and resume from the Timer. After finishing a focus interval, you can start or skip the break.
+
+Organise tasks into six categories and select one for your next session. Browse 12 illustrated gardens and revisit completed and interrupted sessions by date. The weekly view shows completed focus minutes, streaks and planned versus actual time by category. Choose from 52 weekly programmes or plan a three-session challenge on weekdays you select.
+
+Optional reminders, Home Screen and Lock Screen widgets, and Live Activities on supported devices help you keep track of sessions. Your history is stored locally, and you can import or export session records as JSON.

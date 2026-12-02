@@ -1,0 +1,7 @@
+SweetFocus 1.2.3, build 284, uses bundle ID com.fruitfocus.app. It runs on iPhone and iPad with iOS or iPadOS 17.4 or later. No account is required.
+
+Skip or finish the welcome carousel. In Settings, set the focus duration to one minute. Optionally add and select a task in Tasks, then return to Timer and tap the branch or countdown to begin. Pause and resume if desired. Let the interval finish and tap the fruit to see the session record. Start or skip the break, then relaunch and check that the fruit and record remain. To see interrupted history, discard an in-progress focus interval. Garden shows records by date, and Week shows totals, charts and programme progress.
+
+The timer works with notifications denied. Settings requests permission for local focus and break alerts, an optional daily reminder and optional evening streak reminders. The app declares a push entitlement and remote-notification background mode. Its implemented alerts are local, with no remote push registration or sender. It requests no camera, microphone, photo library, location, calendar, health or biometric access.
+
+App data is stored locally. Settings uses the iOS file picker to export or import JSON session records. Imports merge by record ID. Week exports through the native share sheet. WidgetKit widgets read shared local data, and ActivityKit displays the session countdown on supported devices. Both open the Timer. The app has no CloudKit sync, third-party SDKs, advertising or purchases.

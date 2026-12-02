@@ -1,0 +1,420 @@
+{
+  "developmentLocalization": "en-US",
+  "markets": [
+    "en-US",
+    "en-GB",
+    "en-CA",
+    "fr-CA",
+    "en-AU",
+    "de-DE",
+    "fr-FR",
+    "it-IT",
+    "nl-NL",
+    "ja-JP",
+    "ko-KR",
+    "sv-SE",
+    "da-DK",
+    "nb-NO",
+    "fi-FI",
+    "pt-BR"
+  ],
+  "bundleLanguageAliases": [
+    "en",
+    "de",
+    "fr"
+  ],
+  "contentIDs": {
+    "garden": [
+      "berry",
+      "cherry",
+      "citrus",
+      "kiwi",
+      "lemon",
+      "mango",
+      "melon",
+      "orchard",
+      "peach",
+      "pear",
+      "pineapple",
+      "vine"
+    ],
+    "ritual": [
+      "admin-sweep",
+      "analysis",
+      "case-study",
+      "chapter-map",
+      "classic",
+      "clean-data",
+      "clear-start",
+      "concept-pair",
+      "debug-pass",
+      "deep-reading",
+      "deep-work",
+      "design-pass",
+      "desk-reset",
+      "example-build",
+      "feedback-sort",
+      "first-draft",
+      "focused-build",
+      "long-draft",
+      "long-form",
+      "note-distill",
+      "one-section",
+      "open-page",
+      "plan-tomorrow",
+      "practice-set",
+      "priority-sort",
+      "problem-frame",
+      "prototype",
+      "quick-reply",
+      "reading-scan",
+      "recall-pass",
+      "review-cycle",
+      "revision-pass",
+      "rough-diagram",
+      "sketch-pair",
+      "source-check",
+      "task-breakdown"
+    ],
+    "program": [
+      "attention-audit",
+      "better-breaks",
+      "big-deliverable",
+      "case-comparison",
+      "clean-inputs",
+      "close-loops",
+      "compare",
+      "define-success",
+      "draft-order",
+      "draft-starts",
+      "draw-relationships",
+      "early-window",
+      "end-week-review",
+      "evidence-week",
+      "feedback-week",
+      "fewer-switches",
+      "finish-pages",
+      "first-hard-thing",
+      "fix-a-snag",
+      "follow-a-constraint",
+      "fresh-ideas",
+      "gentle-start",
+      "handoff",
+      "late-window",
+      "learn-by-doing",
+      "light-week",
+      "long-document",
+      "lunch-window",
+      "mixed-days",
+      "morning-tools",
+      "practice-errors",
+      "proof-notes",
+      "protected-block",
+      "quick-proofs",
+      "quiet-inbox",
+      "read-better",
+      "read-deep",
+      "reduce-scope",
+      "remember",
+      "repeat-checkpoint",
+      "restart-notes",
+      "review-before-send",
+      "revisit-a-decision",
+      "small-wins",
+      "steady-progress",
+      "study-map",
+      "take-stock",
+      "teach",
+      "testable-work",
+      "tidy-language",
+      "tomorrow-ready",
+      "year-in-review"
+    ]
+  },
+  "compiledBundles": {
+    "Orbe.app": {
+      "en-US": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "en-GB": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "en-CA": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "fr-CA": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "en-AU": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "de-DE": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "fr-FR": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "it-IT": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "nl-NL": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "ja-JP": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "ko-KR": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "sv-SE": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "da-DK": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "nb-NO": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "fi-FI": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "pt-BR": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "en": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "de": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "fr": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      }
+    },
+    "Glint.appex": {
+      "en-US": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "en-GB": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "en-CA": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "fr-CA": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "en-AU": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "de-DE": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "fr-FR": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "it-IT": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "nl-NL": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "ja-JP": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "ko-KR": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "sv-SE": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "da-DK": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "nb-NO": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "fi-FI": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "pt-BR": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "en": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "de": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      },
+      "fr": {
+        "keys": 340,
+        "catalogFields": 188,
+        "pluralKeys": 5,
+        "name": "SweetFocus"
+      }
+    }
+  },
+  "sharedLoanwordsOrLabels": {
+    "fr-CA": [
+      "ok"
+    ],
+    "de-DE": [
+      "ok",
+      "tab.timer"
+    ],
+    "fr-FR": [
+      "ok"
+    ],
+    "it-IT": [
+      "ok",
+      "privacy",
+      "tab.timer"
+    ],
+    "nl-NL": [
+      "category.planning",
+      "ok",
+      "privacy",
+      "tab.timer",
+      "tab.week"
+    ],
+    "ja-JP": [
+      "ok"
+    ],
+    "ko-KR": [],
+    "sv-SE": [
+      "ok",
+      "tab.timer"
+    ],
+    "da-DK": [
+      "ok",
+      "tab.timer"
+    ],
+    "nb-NO": [
+      "ok"
+    ],
+    "fi-FI": [
+      "ok"
+    ],
+    "pt-BR": [
+      "ok"
+    ],
+    "de": [
+      "ok",
+      "tab.timer"
+    ],
+    "fr": [
+      "ok"
+    ]
+  }
+}
