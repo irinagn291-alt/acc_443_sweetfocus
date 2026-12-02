@@ -1,4 +1,4 @@
-<!-- gf-brief source=f257254ea9da6209dc7806db77a835ab5e29b0585e8e2f2a56c4660e5a79c4dc written=2026-12-02T23:56:18+03:00 -->
+<!-- gf-brief source=f19a36b9b4db05db27699fa52aaabb778891e2d4017e739584e85676d373a338 written=2026-12-02T23:57:32+03:00 -->
 # SweetFocus
 
 ## What it is
