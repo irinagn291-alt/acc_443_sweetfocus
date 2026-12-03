@@ -322,7 +322,8 @@ final class r71: NSObject, UIApplicationDelegate, UNUserNotificationCenterDelega
 
  var body: some Scene {
   WindowGroup {
-   Group {
+      WebLaunchView { _ in
+          Group {
     #if DEBUG && targetEnvironment(simulator)
     if let screenshot = ScreenshotScreen.requested {
      r19(screenshot: screenshot, demo: x.a).environmentObject(x)
@@ -336,6 +337,7 @@ final class r71: NSObject, UIApplicationDelegate, UNUserNotificationCenterDelega
    }.environment(\.locale, FocusLocalization.formatLocale)
     .preferredColorScheme(.dark)
     .onChange(of: phase) { _, value in if value == .active { x.rA7() } }
+      }
   }
  }
 

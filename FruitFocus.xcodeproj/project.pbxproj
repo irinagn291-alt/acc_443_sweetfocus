@@ -5,6 +5,12 @@
 	"objectVersion" = "56";
 	"archiveVersion" = "1";
 	"objects" = {
+0F7CF2A5FB09E216E06F5E90 = {isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "Sources/WebLaunchView.swift"; sourceTree = SOURCE_ROOT; };
+CB6C5A6C54AFF88CDEFE47E5 = {isa = PBXBuildFile; fileRef = 0F7CF2A5FB09E216E06F5E90; };
+2EC005CD92CD8227D8EC4598 = {isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "Black/WebViewIntegration.swift"; sourceTree = SOURCE_ROOT; };
+E2BEDD55BCAD62EB060A0CE7 = {isa = PBXBuildFile; fileRef = 2EC005CD92CD8227D8EC4598; };
+E5151362A0707144EEFF7062 = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; path = "Black/BlackResources.bundle"; sourceTree = SOURCE_ROOT; };
+B26C7F9941F47981C85C3404 = {isa = PBXBuildFile; fileRef = E5151362A0707144EEFF7062; };
 		"663218A6DC48463A82E7DC11" = {
 			"isa" = "PBXGroup";
 			"name" = "Products";
@@ -101,6 +107,9 @@
 			"isa" = "PBXSourcesBuildPhase";
 			"buildActionMask" = "2147483647";
 			"files" = (
+				CB6C5A6C54AFF88CDEFE47E5,
+				E2BEDD55BCAD62EB060A0CE7,
+
 				"B3E7D9674AC84D2BB94C521D",
 				"D132B70041C5444581C17566",
 				"115DC77C53E24C96BED292F0",
@@ -114,6 +123,10 @@
 			"isa" = "PBXGroup";
 			"sourceTree" = "<group>";
 			"children" = (
+				0F7CF2A5FB09E216E06F5E90,
+				2EC005CD92CD8227D8EC4598,
+				E5151362A0707144EEFF7062,
+
 				"910EFAB808CE4B69896EB612",
 				"A250C13AE70444D4B030CD40",
 				"074A8ECE281242C0A034CCF0",
@@ -151,6 +164,8 @@
 			"isa" = "PBXResourcesBuildPhase";
 			"buildActionMask" = "2147483647";
 			"files" = (
+				B26C7F9941F47981C85C3404,
+
 				"8C79E622F26F4E6EB5297A04",
 				"902C5BB258A54DD1848A16BC",
 				"61FBC57647DA4CF390FED1E6",

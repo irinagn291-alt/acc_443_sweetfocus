@@ -6,6 +6,7 @@ let rCream = Color(red:1,green:0.953,blue:0.878)
 let rBack = gardenInk
 let rPanel = Color(red:0.10,green:0.16,blue:0.13)
 struct r19: View {
+ @Environment(\.nativeLaunchLink) private var nativeLaunchLink
  @EnvironmentObject var x: r8
  @Environment(\.dynamicTypeSize) private var dynamicType
  @State var tab = 0
@@ -65,7 +66,7 @@ struct r19: View {
    } message: { Text(zv(x.a.run?.work == true ? "discard.body" : "discard.rest")) }
    .alert(zv("save.title"),isPresented: Binding(get: { x.problem != nil },set: { if !$0 { x.problem = nil } })) { Button(zv("ok")) { x.problem = nil } } message: { Text(x.problem ?? "") }
    .onReceive(pulse) { _ in x.rT2() }
-   .onOpenURL { u in if u.scheme == "fruitfocus", u.host == "timer" { tab = 0 } }
+   .onChange(of: nativeLaunchLink, initial: true) { _, event in if event?.url.host == "timer" { tab = 0 } }
  }
 
  @ViewBuilder private var gardenStack: some View {
